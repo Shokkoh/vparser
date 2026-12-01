@@ -1,0 +1,4 @@
+jdk:
+  - openjdk21
+install:
+  - ./gradlew --no-daemon build publishToMavenLocal -Ppublish_group=com.github.Shokkoh.vparser -Ppublish_version=$VERSION

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": ["${mod_author}"],
+  "license": "${mod_license}",
+  "contact": {
+    "homepage": "${mod_sources}",
+    "sources": "${mod_sources}",
+    "issues": "${mod_issues}"
+  },
+  "icon": "assets/vparser/icon.png",
+  "environment": "*",
+  "depends": {
+    "fabricloader": "${fabric_loader_version_range}",
+    "minecraft": "${minecraft_version_range_fabric}",
+    "java": ">=21"
+  },
+  "custom": {
+    "modmenu": {
+      "badges": ["library"]
+    }
+  }
+}
